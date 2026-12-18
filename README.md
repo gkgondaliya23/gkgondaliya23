@@ -1,59 +1,87 @@
-> ### Hi there 👋
+# Hi, I'm Girish Gondaliya 👋
 
-![](https://komarev.com/ghpvc/?username=gkgondaliya23r&color=lightgrey)
+### MERN Stack Developer | AI Data Quality Analyst | NSDC Certified Master Trainer | Tech Educator
 
+I build full-stack web applications, help aspiring developers become industry-ready, and contribute to reliable AI/ML systems through data quality evaluation.
 
-<!-- Hi there 👋 -->
+My work brings together hands-on software development, backend engineering, technical training, and AI data quality.
 
+[![Profile Views](https://komarev.com/ghpvc/?username=gkgondaliya23&color=0e75b6&style=flat)](https://github.com/gkgondaliya23)
 
-👋 Hi, I’m Girish Gondaliya
+---
 
-👀 I’m interested in Full-stack Developer
+## 👨‍💻 About Me
 
-🌱 I’m currently learning advance Javascript
+- 💻 MERN Stack Developer focused on building responsive, practical web applications.
+- 🤖 AI Data Quality Analyst with an interest in dataset evaluation, annotation quality, and quality benchmarks for AI systems.
+- 🎓 NSDC Certified Master Trainer – AI Data Quality Analyst (SSC/Q8101 v4.0).
+- 👨‍🏫 MERN Stack Coach / Tech Educator at **Red & White Skill Education**.
+- 🌐 Freelance Web Developer.
+- 🧑‍🏫 Previously worked as a Node.js Coach & Educational Consultant at **SkillQode Institute** and Backend Developer at **MicraSol LLP**.
+- 📚 Enjoy mentoring developers, sharing knowledge, and learning new technologies.
 
-<!-- 📫 How to reach me @skillqode.gk@gmail.com -->
+## 🛠️ Tech Stack
 
+### Languages
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=fff)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=fff)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=fff)
 
-## 🛠️ Tech Stack:
-![C](https://img.shields.io/badge/-C-555?style=flat&logo=C&logoColor=A8B9CC)&nbsp;
-![C++](https://img.shields.io/badge/-C++-555?style=flat&logo=C%2B%2B&logoColor=fff)&nbsp;
-![HTML](https://img.shields.io/badge/-HTML-555?style=flat&logo=HTML5&logoColor=orenge)&nbsp;
-![CSS](https://img.shields.io/badge/-CSS-555?style=flat&logo=CSS3&logoColor=blue)&nbsp;
-![javascript](https://img.shields.io/badge/-javascript-555?style=flat&logo=javascript&logoColor=yellow)&nbsp;
-![Node.js](https://img.shields.io/badge/-Node-555?style=flat&logo=node.js&logoColor=green)&nbsp;
-![Express](https://img.shields.io/badge/-Express-555?style=flat&logo=express&logoColor=white)&nbsp;
-![Typescript](https://img.shields.io/badge/-Typescript-555?style=flat&logo=typescript&logoColor=blue)&nbsp;\
-![Git](https://img.shields.io/badge/-Git-555?style=flat&logo=git)&nbsp;
-![GitHub](https://img.shields.io/badge/-GitHub-555?style=flat&logo=github)&nbsp;
-![Visual Studio Code](https://img.shields.io/badge/-Visual%20Studio%20Code-555?style=flat&logo=visual-studio-code&logoColor=007ACC)&nbsp;\
-![Postman](https://img.shields.io/badge/-Postman-555?style=flat&logo=Postman&logoColor=FF5F1F)&nbsp;
-![MySQL](https://img.shields.io/badge/-MYSQL-555?style=flat&logo=MySQL&logoColor=orange)&nbsp;
-![MongoDB](https://img.shields.io/badge/-MongoDB-555?style=flat&logo=mongoDb&logoColor=green)&nbsp;
-![Json](https://img.shields.io/badge/-Json-555?style=flat&logo=Json)&nbsp;
+### Frontend
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=fff)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=fff)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=fff)
 
+### Backend & Databases
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=fff)
+![Express.js](https://img.shields.io/badge/Express.js-000?style=for-the-badge&logo=express&logoColor=fff)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=fff)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=fff)
 
-## Connect with me:<img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Handshake.gif" height="32px">
-<a href="https://www.linkedin.com/in/girish-gondaliya-239010254/" target="blank" >
-  <img align="left"  src="https://img.shields.io/badge/-Linkedin-555?style=flat&logo=Linkedin" />
-  </a>
-  <a href="mailto:gkgondaliya23@gmail.com">
-  <img align="left"  src="https://img.shields.io/badge/-Gmail-555?style=flat&logo=Gmail" />
-  </a>
-<!--   <a href="https://www.instagram.com/gk_gondaliya/">
-    <img align="left"  src="https://img.shields.io/badge/-Instagram-555?style=flat&logo=Instagram" />
-  </a> -->
-  <br>
-  <br>  
-  
-## 📈 GitHub Activity Graph:
-<table>
-    <tr>
-        <td align="center"><a href="https://github.com/gkgondaliya23#gh-light-mode-only"><img src="https://github-readme-stats.vercel.app/api?username=gkgondaliya23&show_icons=true&theme=default&include_all_commits=true#gh-light-mode-only" alt="My GitHub Stats"/></a><a href="https://github.com/gkgondaliya23#gh-dark-mode-only"><img src="https://github-readme-stats.vercel.app/api?username=gkgondaliya23&show_icons=true&theme=tokyonight&include_all_commits=true#gh-dark-mode-only" alt="My GitHub Stats"/></a></td>
-        <td rowspan="2" align="center"><a href="https://github.com/gkgondaliya23#gh-light-mode-only"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gkgondaliya23&theme=default&langs_count=8#gh-light-mode-only" alt="My GitHub Stats"/></a><a href="https://github.com/gkgondaliya23#gh-dark-mode-only"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gkgondaliya23&theme=tokyonight&langs_count=8#gh-dark-mode-only" alt="My GitHub Stats"/></a></td>
-    </tr>
-    <tr>
-        <td align="center"><a href="https://github.com/gkgondaliya23#gh-light-mode-only"><img src="https://github-readme-streak-stats.herokuapp.com/?user=gkgondaliya23&theme=default"/></a><a href="https://github.com/gkgondaliya23#gh-dark-mode-only"><img src="https://github-readme-streak-stats.herokuapp.com/?user=gkgondaliya23&theme=tokyonight"/></a></td>
-    </tr>
-</table>
+### Tools
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=fff)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=fff)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=fff)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=fff)
 
+## 💼 Professional Experience
+
+| Role | Organization |
+|---|---|
+| MERN Stack Coach / Tech Educator | Red & White Skill Education |
+| Freelance Web Developer | Self-employed |
+| Node.js Coach & Educational Consultant | SkillQode Institute |
+| Backend Developer | MicraSol LLP |
+
+## 🎓 Education
+
+- **B.Ed. in Mathematics** — Hemchandracharya North Gujarat University, 2021
+- **B.E. in Electronics & Communication Engineering** — Gujarat Technological University, 2015
+
+## 🏆 Certification
+
+**Master Trainer – AI Data Quality Analyst**  
+National Skill Development Corporation (NSDC) / SSC/Q8101 v4.0
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=gkgondaliya23&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true" alt="Girish's GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gkgondaliya23&layout=compact&theme=tokyonight&hide_border=true" alt="Most used programming languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=gkgondaliya23&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+</p>
+
+## 🤝 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/girish-gondaliya-239010254/)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gkgondaliya23@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gkgondaliya23)
+
+---
+
+<p align="center"><strong>Build with purpose. Learn continuously. Share knowledge. 🚀</strong></p>
