@@ -6,7 +6,7 @@ I build full-stack web applications, help aspiring developers become industry-re
 
 My work brings together hands-on software development, backend engineering, technical training, and AI data quality.
 
-[![Profile Views](https://komarev.com/ghpvc/?username=gkgondaliya23&color=0e75b6&style=flat)](https://github.com/gkgondaliya23)
+[![Profile Views](https://komarev.com/ghpvc/?username=girishgondaliya&color=0e75b6&style=flat)](https://github.com/girishgondaliya)
 
 ---
 
@@ -20,7 +20,7 @@ My work brings together hands-on software development, backend engineering, tech
 - 🧑‍🏫 Previously worked as a Node.js Coach & Educational Consultant at **SkillQode Institute** and Backend Developer at **MicraSol LLP**.
 - 📚 Enjoy mentoring developers, sharing knowledge, and learning new technologies.
 
-## 🛠️ Tech Stack
+## 🛠️ Technical Skills
 
 ### Languages
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000)
@@ -46,6 +46,23 @@ My work brings together hands-on software development, backend engineering, tech
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=fff)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=fff)
 
+## 📊 Data Analytics & AI Tools
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/MS_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+**Data Analytics & AI Skills**
+
+- Data cleaning and preprocessing
+- Exploratory data analysis (EDA)
+- Data visualization and validation
+- AI/ML data annotation
+- Data quality analysis and annotation quality evaluation
+
 ## 💼 Professional Experience
 
 | Role | Organization |
@@ -65,22 +82,20 @@ My work brings together hands-on software development, backend engineering, tech
 **Master Trainer – AI Data Quality Analyst**  
 National Skill Development Corporation (NSDC) / SSC/Q8101 v4.0
 
-## 📊 GitHub Stats
+## 📈 GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=gkgondaliya23&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true" alt="Girish's GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gkgondaliya23&layout=compact&theme=tokyonight&hide_border=true" alt="Most used programming languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=girishgondaliya&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true" alt="Girish's GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=girishgondaliya&layout=compact&theme=tokyonight&hide_border=true" alt="Most used programming languages" />
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=gkgondaliya23&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-</p>
+
 
 ## 🤝 Connect With Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/girishgondaliya/)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gkgondaliya23@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gkgondaliya23)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/girishgondaliya)
 
 ---
 
