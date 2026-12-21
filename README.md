@@ -82,14 +82,14 @@ My work brings together hands-on software development, backend engineering, tech
 **Master Trainer – AI Data Quality Analyst**  
 National Skill Development Corporation (NSDC) / SSC/Q8101 v4.0
 
-## 📈 GitHub Statistics
+<!-- ## 📈 GitHub Statistics
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=girishgondaliya&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true" alt="Girish's GitHub statistics" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=girishgondaliya&layout=compact&theme=tokyonight&hide_border=true" alt="Most used programming languages" />
 </p>
 
-
+ -->
 
 ## 🤝 Connect With Me
 
